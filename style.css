@@ -1491,3 +1491,14 @@ main section[id] {
 .workshop-grid .card p {
   margin-bottom: 14px;
 }
+
+/* Ícones de contato (e-mail, WhatsApp, Instagram) ficam lado a lado também no celular */
+@media (max-width: 760px) {
+  .contact-list.contact-icons {
+    display: flex;
+  }
+
+  .contact-list.contact-icons a {
+    border-radius: 999px;
+  }
+}
