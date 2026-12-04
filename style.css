@@ -1502,3 +1502,24 @@ main section[id] {
     border-radius: 999px;
   }
 }
+
+/* Seção "Os recursos existem" */
+.section-lead {
+  margin-top: 16px;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.resources-section .card h3 i {
+  margin-right: 8px;
+  color: var(--accent);
+}
+
+.resources-section .card p {
+  margin-bottom: 14px;
+}
+
+.resources-section .approval-cta {
+  margin-top: 28px;
+}
