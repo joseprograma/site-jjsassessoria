@@ -1566,3 +1566,14 @@ main section[id] {
     grid-template-columns: 1fr;
   }
 }
+
+.agenda-photo .agenda-title strong {
+  display: block;
+  font-size: 1.05rem;
+  color: var(--text);
+}
+
+.agenda-photo .agenda-title span {
+  display: block;
+  margin-top: 2px;
+}
