@@ -1523,3 +1523,46 @@ main section[id] {
 .resources-section .approval-cta {
   margin-top: 28px;
 }
+
+/* Agenda e articulação (fotos reais) */
+.agenda-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.agenda-photo {
+  margin: 0;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--surface);
+  box-shadow: var(--shadow-strong);
+}
+
+.agenda-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.agenda-photo figcaption {
+  padding: 12px 18px;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+@media (max-width: 980px) {
+  .agenda-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .agenda-grid {
+    grid-template-columns: 1fr;
+  }
+}
